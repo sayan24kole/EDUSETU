@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>App Launcher</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: url("https://static.vecteezy.com/system/resources/previews/013/087/516/non_2x/diagonal-golden-line-glass-cube-on-black-background-illustration-of-website-banner-poster-sign-corporate-business-social-media-post-billboard-agency-advertising-media-motion-video-animation-wave-vector.jpg") 
+                  no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    h1 {
+      font-size: 60px;
+      font-weight: 800;
+      color: #fff;
+      text-shadow: 0 0 10px #ff7043, 0 0 20px #ff5722, 0 0 30px #ff7043;
+      margin-bottom: 40px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+	hakla{
+		color:#5AD92E
+	}
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff7043, 0 0 20px #ff5722, 0 0 30px #ff7043; }
+      to   { text-shadow: 0 0 20px #ff8a65, 0 0 30px #ff7043, 0 0 40px #ff5722; }
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    /* Glass panel wrapper */
+    .lol {
+      width: 1200px;
+      height: 450px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 30px;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      transition: all 0.4s ease;
+    }
+
+    .lol:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .button-container {
+      display: flex;
+      gap: 50px;
+    }
+
+    .app-button {
+      width: 220px;
+      height: 320px;
+      background: linear-gradient(145deg, #293A63, #1e1e1e);
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+      border: none;
+      border-radius: 16px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      transition: all 0.35s ease;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      text-decoration: none;
+      line-height: 1.4;
+    }
+
+    .app-button:hover {
+      background: linear-gradient(135deg, #43e97b, #38f9d7);
+      color: #000;
+      transform: translateY(-6px) scale(1.05);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <!-- Title -->
+  <h1><hakla>Welcome to</hakla> EDUSETU</h1>
+
+  <!-- App Buttons -->
+  <div class="button-container container lol">
+    <a href="http://localhost:8000/mentors.html" class="app-button lol">
+      Mentorship<br>Center
+    </a>
+
+    <a href="http://localhost:8000/lecture.html" class="app-button lol">
+      Study<br>Center
+    </a>
+
+    <a href="http://127.0.0.1:5050/" class="app-button lol">
+      Teacher Login
+    </a>
+
+    <a href="http://127.0.0.1:4000/" class="app-button lol">
+      Quiz Center
+    </a>
+  </div>
+</body>
+</html>
