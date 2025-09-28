@@ -1,0 +1,91 @@
+<head>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      width: 380px;
+      padding: 30px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    form h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      font-weight: 700;
+      color: #333;
+      text-align: center;
+      border-bottom: 2px solid #ff7043;
+      padding-bottom: 8px;
+    }
+
+    label {
+      font-weight: 600;
+      color: #444;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      transition: border 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input[type="text"]:focus {
+      border-color: #ff7043;
+      box-shadow: 0 0 6px rgba(255, 112, 67, 0.4);
+      outline: none;
+    }
+
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #ff7043, #ff5722);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #ff8a65, #ff7043);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <form action="{{ url_for('process_feedback') }}" method="POST" target="_self">
+    <h2>Topic Add</h2>
+
+    <div>
+      <label for="topic">Topic Name</label>
+      <input id="topic" type="text" name="topic" required>
+    </div>
+
+    <div>
+      <label for="feedback">PDF</label>
+      <input id="feedback" type="text" name="feedback" required>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>

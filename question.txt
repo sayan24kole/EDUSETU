@@ -1,0 +1,14 @@
+Energy is the capacity to do work 
+Power refers to the rate at which work is done or energy is transferred
+Whenever a force acts on a body, displacing its point of application of force in any direction except perpendicular to it
+SI unit of work:Joule(J)
+CGS Unit:Erg
+Dimensional formula of power : [M L^2 T^-3]
+Dimensional formula of energy : [M L^2 T^-2]
+The energy possessed by a body by virtue of its motion is known as its kinetic energy.
+For an object of mass m and having a velocity v, the kinetic energy is given by
+K.E. or K = 1/2 mv^2Dimensional Formula of work is [M L^2 T^-2].
+The energy possessed by a body by virtue of its position or condition is known as its potential energy.
+The two common forms of potential energy: gravitational and elastic.
+Gravitational potential energy of a body is the energy possessed by the body by virtue of its position above the surface of the earth.
+Potential energy is mgh.
